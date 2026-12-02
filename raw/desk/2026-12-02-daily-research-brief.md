@@ -179,7 +179,7 @@ CF2701完整平衡表、成本曲线、进口平价、天气损失、席位和�
 
 ### 10.1 最新价格、基差和期限结构
 
-- **主力合约：MA2701。** 12月1日MA2701收盘3347元/吨；行情页列持仓856605手、成交2351499手，夜盘22:59二级报价3352。不同数据平台对当日涨跌幅的时点和字段定义不完全一致，本报告以钢之家明确列出的收盘、结算、成交和持仓字段为准，不混用其他平台涨跌幅。
+- **主力合约：MA2701。** 12月1日MA2701收盘3347元/吨、结算3287元/吨；前结算3179，收盘较前结算+168、结算较前结算+108。成交2351499手、持仓856605手、日增仓16258；夜盘22:59二级行情源报3352元/吨。近月MA2612收盘3566、结算3546，成交607手、持仓1450手、日减仓490手，流动性显著低于MA2701。
 - **太仓现货：** 12月1日早盘3720—3740元/吨；隆众报月上基差由+475—490走弱至+440—450，12下基差约+385—390。另一数据平台按收盘价3347与现货3724计算基差约+377；两者报价时点和基差定义不同，不能视为同一时点的连续收窄。
 - **仓单：** 12月1日郑商所仓单日报合计3578张（约3.578万吨），当日增减0、有效预报0。第三方历史表显示仓单由11月27日750张升至11月30日3578张，12月1日维持3578张；这是一次集中注册，不能再称仓单持续极低。仓单只代表注册可交割资源，不等于全社会库存。
 - **近月/主力：** MA2612为近月交割合约，MA2701为当前主力研究合约，MA2703为次主力；近月与主力价格、持仓和交割条件不可混用。MA2701—MA2702价差约-186元/吨、MA2702—MA2703约-98元/吨，呈近强远弱/反向结构。12月1日前20席位原始明细未完成核验；二级行情页仅提供11月30日TOP10净多空比1.91、总多空比1.19，不能替代12月1日前20席位结论。
@@ -333,14 +333,13 @@ CF2701完整平衡表、成本曲线、进口平价、天气损失、席位和�
 - 亚洲海运原油进口、中东出口，Reuters，2026-12-01：[Reuters](https://www.reuters.com/commentary/reuters-open-interest/asia-seaborne-crude-oil-imports-hit-record-high-fuel-remains-tight-2026-12-01/)
 - EIA周度石油状态报告，统计截至2026-11-20：[EIA WPSR](https://www.eia.gov/petroleum/supply/weekly/)
 - IEA Oil Market Report，2026年11月：[IEA](https://www.iea.org/reports/oil-market-report-november-2026)
-- SC2701夜盘快照，2026-12-02 02:29：[唯爱期货](https://www.iweiai.com/hangqing/sc2701)
+- SC2701夜盘快照，2026-12-02 02:29：[唯爱期货](https://www.iweiai.com/hangqing/sc2701)；SC合约日行情/成交持仓：[INE上海国际能源交易中心](https://www.ine.cn/marketdata/futuresdailydata/)
 - 甲醇MA612/MA2701/MA2702/MA2703收盘、结算、成交、持仓及价差，2026-12-01：[钢之家](https://www.steelhome.com/detailspage.php?nid=4803978&ntype=n)
 - MA主连TOP10多空结构、仓单历史和基差历史（截至2026-11-30，非MA2701前20席）：[期弈雷达](https://www.qyld.info/variety-detail/MA/quotes)
 - 太仓甲醇现货与基差，隆众资讯/东方财富，2026-12-01：[东方财富](https://qhweb.eastmoney.com/news/202612013943865869.html)
 - 甲醇港口库存、内地库存和待发订单，隆众/华泰期货摘要，统计截至2026-11-26：[Reportify](https://reportify.cn/reports/1323294409856520192)；沿海库存与进口船期预测，统计截至2026-11-26：[新浪财经](https://finance.sina.com.cn/money/future/fmnews/2026-11-30/doc-inkapcie7936787.shtml)
 - 甲醇沿海库存、开工、进口船期预测，申万/卓创转述，统计截至2026-11-26：[新浪财经](https://finance.sina.com.cn/money/future/fmnews/2026-11-30/doc-inkapcie7936787.shtml)；[同花顺](https://m.10jqka.com.cn/20261130/c682353698.shtml)
 - 甲醇仓单历史与主连TOP10持仓结构（截至2026-12-01，二级整理）：[期弈雷达](https://www.qyld.info/variety-detail/MA/quotes)
-- 甲醇MA2612/MA2701保证金参数二级汇总，更新2026-11-30：[唯爱期货](https://www.iweiai.com/qihuo/jiachun)
 
 ### 投行/机构研究
 - BlackRock美国股票配置观点，Reuters，2026-12-01：[Reuters](https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/)
