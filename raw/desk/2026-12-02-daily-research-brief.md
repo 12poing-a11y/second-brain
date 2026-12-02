@@ -1,6 +1,8 @@
 角色: Reader
 拟改文件: `raw/desk/2026-12-02-daily-research-brief.md`
 需要你确认: 否；本次仅新增原始研究记录，不改 wiki、CTA 规则或交易执行配置。
+schema_version: desk-note-v1
+tradable: false
 
 # 2026-12-02｜每日投研简报
 
@@ -80,7 +82,7 @@
 ## 4. 全球市场与主要区域分化
 
 - **欧洲：** 12月1日泛欧STOXX 600上涨约0.7%至648.76，连续第四个交易日上涨；矿业股+1.6%、能源股+2.1%、欧元区银行+1.4%，科技板块表现平淡。欧元区11月通胀降至3.7%，仍接近ECB 2%目标的两倍；市场定价12月17日加息25bp的概率约99%。欧洲是资源/银行相对强、科技偏弱，不是全面风险偏好。
-- **亚洲：** 12月1日AP区域快照显示韩国KOSPI上涨约2.9%、日经上涨约0.6%，香港恒生下跌约0.8%；不同市场收盘时点存在差异，不能直接横向计算同一时刻收益。韩国11月出口创纪录约1216亿美元，同比增100.2%，半导体出口是主要推动之一。日本方面，美元兑日元接近160.86，若日本央行加息预期增强，套息交易平仓可能放大区域波动。
+- **亚洲：** AP于12月1日11:34 ET的区域快照显示，上海股市当时约跌0.6%、首尔约涨1.2%，亚洲市场表现分化；该快照不是所有市场的最终收盘值。韩国11月出口创纪录约1216亿美元，同比增100.2%，半导体出口是主要推动之一。日本指数当日收盘涨跌本次未取得可靠同一口径数据；美元兑日元接近160.86，若日本央行加息预期增强，套息交易平仓可能放大区域波动。
 - **中国及贸易：** 中国官方制造业PMI低于50，而韩国芯片出口和美国半导体股强势，说明全球AI需求与中国A股科技股走势并不一致。12月1日未检索到可确认的中美新关税协议或重大政策落地；出口管制、芯片合规与供应链审查仍是AI硬件估值的政策折价来源。
 - **全球供需传导：** 欧洲能源进口成本对油价更敏感；日韩半导体出口对全球电子材料和铜需求有正向指示意义；美元和美债收益率上升则会抵消部分商品需求利多。美元/日元接近160的水平还带来日本政策干预与套息交易逆转风险。
 
@@ -326,6 +328,7 @@ CF2701完整平衡表、成本曲线、进口平价、天气损失、席位和�
 - 美国均线结构，MarketWatch/FactSet，2026-12-01：[MarketWatch](https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-rally-ai-caution-nvidia-ceo-jensen-huang-congress/card/s-p-500-joins-dow-above-a-key-chart-level-while-nasdaq-has-a-bit-more-to-go-jJILMRtfcsL13XKtgOL2)
 - A股收盘、指数、板块和涨跌家数，东方财富/21世纪经济报道，2026-12-01：[东方财富](https://finance.eastmoney.com/a/202612013944014492.html)；半导体、通信资金流出与MLCC盘中表现：[新浪财经](https://finance.sina.com.cn/stock/bxjj/2026-12-01/doc-inkarhhk9784977.shtml)；央行逆回购与净投放：[每日经济新闻](https://www.nbd.com.cn/articles/2026-12-01/4663986.html)
 - 欧洲股市与ECB定价，Reuters，2026-12-01：[Reuters](https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/)
+- 亚洲区域市场快照，AP经Washington Post转载，2026-12-01：[AP/Washington Post](https://www.washingtonpost.com/business/2026/12/01/stock-markets-ai-earnings-oil/3ab3ea32-ed46-11f1-9a60-dca748881cec_story.html)
 - 韩国11月出口及半导体出口，Reuters，2026-12-01：[Reuters](https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/)
 
 ### 能源、原油与甲醇
