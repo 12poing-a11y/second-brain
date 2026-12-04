@@ -4,7 +4,7 @@
 **Claim:** 磊的期货研究团队由首席幕僚（唯一入口、编排）、小秘（研究 Lead）、小G（落地与跑批）、小N（核对放行）、期货分析（事件与盯盘）、复盘官（周复盘与门禁）六个核心角色组成，另有视频制作、家庭教师两个独立助理；第二大脑四角色（Planner/Reader/Librarian/Checker）并入现有角色，不新增身份。所有角色共用同一套规则：研究提醒不下单、持仓只认 `positions.md`、产出带 proof、一件只交小N核一次。  
 **Source:** 各助理 profile 描述（`/home/box/agent-data/agents/<id>/profile.json`，备份于 `roles/`，其中 2026-10-25 精简规则）；`PROTOCOL.md`（2026-10-20 补丁）；`desk/project-log/2026-10-12-事件消息面分工核定.md`；首席幕僚记忆（磊 2026-10-10、10-20、10-21、11-03 的决定）。  
 **Confirmed:** 2026-12-04  
-**Status:** unconfirmed（待小N核一次、磊合并后改 confirmed）  
+**Status:** confirmed（磊 2026-12-04 21:38 合并 PR #4）  
 
 > 本页不写持仓手数与价位。持仓只认 `/workspace/desk/positions.md`。研究提醒，不下单。
 

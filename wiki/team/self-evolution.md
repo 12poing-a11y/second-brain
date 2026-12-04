@@ -4,7 +4,7 @@
 **Claim:** 团队靠七条互相咬合的机制自我改进：①每周一复盘官复盘并出带门禁的 skill/routine 草案；②周日第二大脑审计（Checker）；③盘面背离 30 分钟查因 + 升级模块 + 历史回放验收；④失败 2 次升级磊（stuck 规则、待核闭环 3 个交易日、routine 失败升级卡）；⑤试跑 → 小N核 → 切正式，旧版只停不删；⑥brief 三件套 + proof 门禁；⑦第二大脑四角色分职与纠错规则。每条改动必须有回放/失败用例作验收，未过门禁不上线。  
 **Source:** `desk/project-log/` 内的周复盘、门禁评测、SOP 文件（路径见各行）；`PROTOCOL.md`；`desk/drafts/second-brain-integrity/`；首席幕僚记忆（磊的决定转述）。  
 **Confirmed:** 2026-12-04  
-**Status:** unconfirmed（待小N核一次、磊合并后改 confirmed）  
+**Status:** confirmed（磊 2026-12-04 21:38 合并 PR #4）  
 
 > 研究提醒，不下单。本页只记机制，不记持仓。出处标记同 [`rules-timeline.md`](../trading/rules-timeline.md)：[F] 落盘文件，[M] 首席记忆（磊决定的转述）。
 

@@ -4,7 +4,7 @@
 **Claim:** 磊的交易与风控规则按「日期 + 出处」排成时间线：研究提醒不下单、磊手动下单；持仓与风控只认 `/workspace/desk/positions.md`；日损线 4%（6,000 元）、回撤线 8%（12,000 元），回撤从 15 万权益起算；CF2701/CF2705 止损、移仓、网格口径以最新生效版为准。冲突口径并列写出，拿不准的标「待核」。  
 **Source:** `/workspace/desk/positions.md`（sha256 `9270182fbdc034a826539abe23e33a5409b1c1a74eaa0ba903efca2e24b688e7`，最近更新 2026-12-03 22:37）；`/workspace/desk/risk-rules.md`（2026-10-09）；`/workspace/desk/project-log/` 各出处文件；首席幕僚记忆（磊决定的转述）。备份包见 [`skills-index.md`](../team/skills-index.md)。  
 **Confirmed:** 2026-12-04  
-**Status:** unconfirmed（待小N核一次、磊合并后改 confirmed）  
+**Status:** confirmed（磊 2026-12-04 21:38 合并 PR #4）  
 
 > 本页不记当前手数与价位（持仓数字只认 `positions.md`，那里改得最快）。下文出现的价位是「规则参数」或「已成交的历史事件」，不是现仓快照。研究提醒，不下单。
 

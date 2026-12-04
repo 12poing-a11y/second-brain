@@ -4,7 +4,7 @@
 **Claim:** 共享电脑上有 14 个通用技能（`/home/box/agent-data/workflows/`）和一份工作区技能副本（`/workspace/skills/`，含 `pack/`、`incoming/` 原始包）；团队自己的「技能」主要是落盘的 SOP/规程（编排、背离复盘、盯盘、待核闭环、失败升级、运行规则脚本）和各角色 profile。2026-12-04 已做全量备份：`/workspace/backups/2026-12-04-skills-rules/`，tar.gz 与逐文件 sha256 清单可复核。  
 **Source:** `/home/box/agent-data/workflows/*/SKILL.md`；`/workspace/skills/`；`/workspace/desk/project-log/`；备份 `MANIFEST.tsv`。  
 **Confirmed:** 2026-12-04  
-**Status:** unconfirmed（待小N核一次、磊合并后改 confirmed）  
+**Status:** confirmed（磊 2026-12-04 21:38 合并 PR #4）  
 
 > 研究提醒，不下单。不含任何密码/token（TQ_PASSWORD 只在环境变量里，未写入任何文件，备份前已做关键字扫描）。
 
